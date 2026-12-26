@@ -5,6 +5,7 @@ Game detektif untuk 4 sampai 10 HP, buatan **Risky Gems**. Semua ikut ronda mala
 - Satu orang menekan **Buat kamar**, yang lain memindai kode QR atau mengetik 4 huruf kodenya.
 - Warga menyelesaikan tugas kampung. Maling menghabisi warga, mematikan listrik, dan menjebol pintu air.
 - Ada korban atau curiga? Lapor atau pukul kentongan, lalu voting.
+- Tombol **Mik** untuk ngobrol. Saat keliling hanya orang yang dekat yang mendengar, saat musyawarah semua yang masih hidup mendengar.
 - Kurang orang? Tambah bot, atau tekan **Latihan** untuk main sendiri.
 
 HP yang membuat kamar menjadi tuan rumah, jadi layarnya harus tetap terbuka selama main.
