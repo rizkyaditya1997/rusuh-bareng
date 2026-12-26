@@ -1,6 +1,6 @@
 // Menyimpan game supaya bisa dimainkan tanpa internet.
 // Halaman selalu dicoba dari internet dulu, jadi versi baru langsung terpakai.
-const NAMA='ronda-malam-1';
+const NAMA='ronda-malam-2';
 const ISI=['./','manifest.webmanifest','lilita-one.woff2','nunito-600.woff2','nunito-800.woff2','ikon-180.png','ikon-192.png','ikon-512.png','favicon-48.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(NAMA).then(c=>c.addAll(ISI)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('ronda-malam-')&&n!==NAMA).map(n=>caches.delete(n)))));self.clients.claim()});
